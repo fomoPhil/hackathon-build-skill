@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="920" height="440" rx="14" fill="#faf9f6"/>
+  <rect x="0.5" y="0.5" width="919" height="439" rx="14" fill="none" stroke="#e5e1d8"/>
+
+  <text x="460" y="44" text-anchor="middle" font-size="21" font-weight="700" fill="#23211d">Judges score the whole loop, not the best part</text>
+
+  <!-- LEFT PANEL: most teams -->
+  <rect x="36" y="70" width="420" height="300" rx="12" fill="#ffffff" stroke="#e5e1d8"/>
+  <text x="246" y="100" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="2" fill="#b3541e">MOST TEAMS</text>
+  <text x="246" y="121" text-anchor="middle" font-size="13" fill="#6b675e">Polished parts, broken whole</text>
+
+  <!-- five stage boxes -->
+  <g font-size="12" font-weight="600" text-anchor="middle">
+    <rect x="56"  y="150" width="64" height="44" rx="8" fill="#f1efe9" stroke="#d8d3c6"/>
+    <text x="88"  y="176" fill="#23211d">Idea</text>
+    <rect x="138" y="150" width="64" height="44" rx="8" fill="#f1efe9" stroke="#d8d3c6"/>
+    <text x="170" y="176" fill="#23211d">Data</text>
+    <rect x="220" y="150" width="64" height="44" rx="8" fill="#fdf1e7" stroke="#e8bd8f"/>
+    <text x="252" y="176" fill="#8a3e13">Engine</text>
+    <rect x="302" y="150" width="64" height="44" rx="8" fill="#fdf1e7" stroke="#e8bd8f"/>
+    <text x="334" y="176" fill="#8a3e13">UI</text>
+    <rect x="384" y="150" width="64" height="44" rx="8" fill="#f1efe9" stroke="#d8d3c6"/>
+    <text x="416" y="176" fill="#23211d">Demo</text>
+  </g>
+
+  <!-- polish sparkles over the shiny parts -->
+  <g fill="#d4a843">
+    <path d="M252 132 l3.5 8 8 3.5 -8 3.5 -3.5 8 -3.5 -8 -8 -3.5 8 -3.5 z" transform="translate(0,-6) scale(0.9) translate(28,16)"/>
+    <path d="M334 132 l3.5 8 8 3.5 -8 3.5 -3.5 8 -3.5 -8 -8 -3.5 8 -3.5 z" transform="translate(0,-6) scale(0.9) translate(37,16)"/>
+  </g>
+  <text x="252" y="216" text-anchor="middle" font-size="10.5" fill="#b3891e">best in show</text>
+  <text x="334" y="216" text-anchor="middle" font-size="10.5" fill="#b3891e">gorgeous</text>
+
+  <!-- connectors: two good, two broken -->
+  <g stroke="#9a958a" stroke-width="2">
+    <line x1="120" y1="172" x2="134" y2="172"/>
+    <line x1="202" y1="172" x2="216" y2="172"/>
+  </g>
+  <g stroke="#c0392b" stroke-width="2.5">
+    <line x1="288" y1="165" x2="298" y2="179"/>
+    <line x1="298" y1="165" x2="288" y2="179"/>
+    <line x1="370" y1="165" x2="380" y2="179"/>
+    <line x1="380" y1="165" x2="370" y2="179"/>
+  </g>
+
+  <text x="246" y="256" text-anchor="middle" font-size="14" fill="#6b675e">The loop never closes.</text>
+
+  <rect x="86" y="286" width="320" height="46" rx="23" fill="#faeceb" stroke="#e5b8b3"/>
+  <text x="246" y="306" text-anchor="middle" font-size="13.5" font-weight="700" fill="#a13327">At submission: an incomplete thing</text>
+  <text x="246" y="323" text-anchor="middle" font-size="12" fill="#a13327">however beautiful the pieces</text>
+
+  <!-- RIGHT PANEL: winners -->
+  <rect x="468" y="70" width="420" height="300" rx="12" fill="#ffffff" stroke="#cfe3d4"/>
+  <text x="678" y="100" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="2" fill="#2e6b3f">WINNERS</text>
+  <text x="678" y="121" text-anchor="middle" font-size="13" fill="#6b675e">Plain parts, complete loop</text>
+
+  <g font-size="12" font-weight="600" text-anchor="middle">
+    <rect x="488" y="150" width="64" height="44" rx="8" fill="#ecf5ee" stroke="#a9cdb3"/>
+    <text x="520" y="176" fill="#23543a">Idea</text>
+    <rect x="570" y="150" width="64" height="44" rx="8" fill="#ecf5ee" stroke="#a9cdb3"/>
+    <text x="602" y="176" fill="#23543a">Data</text>
+    <rect x="652" y="150" width="64" height="44" rx="8" fill="#ecf5ee" stroke="#a9cdb3"/>
+    <text x="684" y="176" fill="#23543a">Engine</text>
+    <rect x="734" y="150" width="64" height="44" rx="8" fill="#ecf5ee" stroke="#a9cdb3"/>
+    <text x="766" y="176" fill="#23543a">UI</text>
+    <rect x="816" y="150" width="64" height="44" rx="8" fill="#ecf5ee" stroke="#a9cdb3"/>
+    <text x="848" y="176" fill="#23543a">Demo</text>
+  </g>
+
+  <!-- solid connectors with arrowheads -->
+  <defs>
+    <marker id="arrG" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 z" fill="#2e6b3f"/>
+    </marker>
+  </defs>
+  <g stroke="#2e6b3f" stroke-width="2" marker-end="url(#arrG)">
+    <line x1="552" y1="172" x2="564" y2="172"/>
+    <line x1="634" y1="172" x2="646" y2="172"/>
+    <line x1="716" y1="172" x2="728" y2="172"/>
+    <line x1="798" y1="172" x2="810" y2="172"/>
+  </g>
+  <!-- closing loop under the chain -->
+  <path d="M848 198 L848 226 L520 226 L520 202" fill="none" stroke="#2e6b3f" stroke-width="2" stroke-dasharray="1 0" marker-end="url(#arrG)"/>
+  <text x="684" y="243" text-anchor="middle" font-size="12" fill="#2e6b3f">runs end to end, live, at the demo</text>
+
+  <text x="678" y="266" text-anchor="middle" font-size="14" fill="#6b675e">Nothing fancy anywhere. Everything connected.</text>
+
+  <rect x="518" y="286" width="320" height="46" rx="23" fill="#ecf5ee" stroke="#a9cdb3"/>
+  <text x="678" y="306" text-anchor="middle" font-size="13.5" font-weight="700" fill="#23543a">At submission: a working whole</text>
+  <text x="678" y="323" text-anchor="middle" font-size="12" fill="#23543a">and that is what takes the prize</text>
+
+  <text x="460" y="408" text-anchor="middle" font-size="13.5" fill="#6b675e">Observed at a 2026 hackathon: every category winner had a complete functioning solution.</text>
+  <text x="460" y="426" text-anchor="middle" font-size="13.5" fill="#6b675e">Several losers had objectively better pieces. The pieces did not matter.</text>
+</svg>

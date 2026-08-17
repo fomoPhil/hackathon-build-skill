@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="920" height="500" rx="14" fill="#faf9f6"/>
+  <rect x="0.5" y="0.5" width="919" height="499" rx="14" fill="none" stroke="#e5e1d8"/>
+
+  <text x="460" y="42" text-anchor="middle" font-size="21" font-weight="700" fill="#23211d">How the skill protects completion</text>
+
+  <!-- ruling question banner -->
+  <rect x="170" y="60" width="580" height="38" rx="19" fill="#23211d"/>
+  <text x="460" y="84" text-anchor="middle" font-size="14.5" font-weight="600" fill="#faf9f6">Ruling question: "Is the full loop working end-to-end right now?"</text>
+
+  <!-- timeline axis -->
+  <line x1="56" y1="150" x2="864" y2="150" stroke="#c9c4b8" stroke-width="2"/>
+  <text x="56" y="128" font-size="12" font-weight="700" fill="#6b675e">HOUR 0</text>
+  <text x="864" y="128" text-anchor="end" font-size="12" font-weight="700" fill="#6b675e">DEADLINE</text>
+
+  <!-- phase blocks -->
+  <g text-anchor="middle">
+    <rect x="56" y="166" width="212" height="64" rx="9" fill="#fdf1e7" stroke="#e8bd8f"/>
+    <text x="162" y="190" font-size="13" font-weight="700" fill="#8a3e13">HOUR ONE</text>
+    <text x="162" y="207" font-size="12" fill="#8a3e13">Demo script = the spec</text>
+    <text x="162" y="222" font-size="12" fill="#8a3e13">Submission Zero shakedown</text>
+
+    <rect x="278" y="166" width="150" height="64" rx="9" fill="#ecf5ee" stroke="#a9cdb3"/>
+    <text x="353" y="194" font-size="12.5" font-weight="700" fill="#23543a">Walking skeleton</text>
+    <text x="353" y="211" font-size="12" fill="#23543a">thinnest real loop first</text>
+
+    <rect x="438" y="166" width="164" height="64" rx="9" fill="#ecf5ee" stroke="#a9cdb3"/>
+    <text x="520" y="194" font-size="12.5" font-weight="700" fill="#23543a">Upgrade the loop</text>
+    <text x="520" y="211" font-size="12" fill="#23543a">never break it</text>
+
+    <rect x="638" y="166" width="100" height="64" rx="9" fill="#eef2f7" stroke="#c3d2e2"/>
+    <text x="688" y="194" font-size="12.5" font-weight="700" fill="#3c5a7a">Video</text>
+    <text x="688" y="211" font-size="12" fill="#3c5a7a">reserved block</text>
+
+    <rect x="748" y="166" width="116" height="64" rx="9" fill="#eef2f7" stroke="#c3d2e2"/>
+    <text x="806" y="194" font-size="12.5" font-weight="700" fill="#3c5a7a">Submit + verify</text>
+    <text x="806" y="211" font-size="12" fill="#3c5a7a">reserved block</text>
+  </g>
+
+  <!-- freeze line -->
+  <line x1="620" y1="138" x2="620" y2="244" stroke="#b3541e" stroke-width="2.5" stroke-dasharray="5 4"/>
+  <text x="620" y="262" text-anchor="middle" font-size="12.5" font-weight="700" fill="#8a3e13">FREEZE: a turnaround time, not a feeling</text>
+  <text x="620" y="278" text-anchor="middle" font-size="11.5" fill="#8a3e13">after this line, no new features, no matter how close it feels</text>
+
+  <!-- always-submittable ribbon -->
+  <rect x="56" y="296" width="546" height="34" rx="17" fill="#ecf5ee" stroke="#a9cdb3"/>
+  <text x="329" y="318" text-anchor="middle" font-size="13" font-weight="600" fill="#23543a">A valid (ugly) submission exists from hour one. The event only upgrades it.</text>
+  <rect x="612" y="296" width="252" height="34" rx="17" fill="#ecf5ee" stroke="#a9cdb3"/>
+  <text x="738" y="318" text-anchor="middle" font-size="13" font-weight="700" fill="#23543a">Zero-score failure: impossible</text>
+
+  <!-- three doctrine cards -->
+  <g text-anchor="middle">
+    <rect x="56" y="352" width="256" height="86" rx="10" fill="#ffffff" stroke="#e5e1d8"/>
+    <text x="184" y="376" font-size="12.5" font-weight="700" fill="#23211d">THE SLEEP CONTRACT</text>
+    <text x="184" y="396" font-size="12" fill="#6b675e">No permission-gated step may ever</text>
+    <text x="184" y="412" font-size="12" fill="#6b675e">end an unattended overnight run.</text>
+    <text x="184" y="428" font-size="12" fill="#6b675e">Gated actions run while you are awake.</text>
+
+    <rect x="332" y="352" width="256" height="86" rx="10" fill="#ffffff" stroke="#e5e1d8"/>
+    <text x="460" y="376" font-size="12.5" font-weight="700" fill="#23211d">WORKAROUNDS ARE LEGAL</text>
+    <text x="460" y="396" font-size="12" fill="#6b675e">Scrappy beats elegant-but-incomplete.</text>
+    <text x="460" y="412" font-size="12" fill="#6b675e">Undisclosed fakes are the one crime.</text>
+    <text x="460" y="428" font-size="12" fill="#6b675e">Test: "Would I say it out loud to a judge?"</text>
+
+    <rect x="608" y="352" width="256" height="86" rx="10" fill="#ffffff" stroke="#e5e1d8"/>
+    <text x="736" y="376" font-size="12.5" font-weight="700" fill="#23211d">PRE-COMMITTED DIVERTS</text>
+    <text x="736" y="396" font-size="12" fill="#6b675e">"IF X still failing at T-12,</text>
+    <text x="736" y="412" font-size="12" fill="#6b675e">THEN fallback Y. No debate."</text>
+    <text x="736" y="428" font-size="12" fill="#6b675e">Hard calls made while judgment is fresh.</text>
+  </g>
+
+  <text x="460" y="472" text-anchor="middle" font-size="13" fill="#6b675e">After the event, lessons become rule diffs in the log. The skill gets sharper every hackathon.</text>
+</svg>
